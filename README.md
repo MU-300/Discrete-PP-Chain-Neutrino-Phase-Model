@@ -12,7 +12,7 @@ All algebraic operations in this framework—specifically cyclic frame-rate rota
 
 ### 2. Post-Hoc Nature of Physical Scales (物理的スケールの事後性)
 Dimensional quantities (length, time, mass, energy) are neither axioms nor derived outputs of this model. Rather, physical scales are *post-hoc* interpretive labels assigned only when an external observer introduces a reference yardstick. Consequently, quantitative fitting to dimensional experimental values is explicitly **out of scope**.
-長さ・時間・質量・エネルギーなどの次元を持つ物理量は、本モデルの公理でも導出対象でもない。物理的スケールとは、観測者が外部の参照基準（ものさし）を導入した際に事後的に貼り付けられる解釈ラベルにすぎない。したがって、次元付き実験値への定量的フィッティングは本体系の**適用範囲外（Out of Scope）**とする。
+長さ・時間・質量・エネルギーなどの次元を持つ物理量は、本モデルの公理でも導出対象でもない。物理的スケールとは、観測者が外部の参照基準（ものさし）を導入した際に事後的に貼り付けられる解釈ラベルにすぎない。したがって、次元付き実験値への定量的フィッティングは本体系の **適用範囲外（Out of Scope）** とする。
 
 ### 3. Criteria for Structural & Topological Evaluation (構造的・トポロジカルな検証基準)
 The validity of this framework is evaluated solely by its discrete algebraic consistency and structural invariants across scales:
@@ -67,12 +67,12 @@ Rather than continuous quantum tunneling over linear time, the PP-I chain operat
 * **離散的意味:** 反発する2陽子の非対称性が $D_4$ トライアリティの $C_3$ 巡回（1/3位相回転）と同期したフレームで反転し、直交射影によって余剰自由度が $e^+$ と $\nu_e$ （ $K=0$ 断面）としてアポトーシス排出され、中間体である重陽子（ $^2\text{H}$ ）が形成されます。
 
 ### Step 2: $U(1)$ Phase Locking & $K < 0$ Radiation ($^2\text{H} + p \to {}^3\text{He} + \gamma$)
-* **Algebraic Mechanism:** The open deuteron state immediately captures an adjacent proton within minimal $C_n$ ticks. Projecting onto the complex phase circle $S^1$ ($G_2 \to U(1)$), excess energy is radiated as a gamma-ray photon ($\gamma$) into the $K < 0$ diffusive regime, rounding the nucleus into a three-body $^3\text{He}$ configuration.
-* **離散的意味:** 開いた状態の重陽子が最短フレーム更新で陽子を捕獲し、複素位相 $S^1$ への射影によって余剰エネルギーをガンマ線光子（ $K < 0$ 拡散）として切り離し、3核子対称の $^3\text{He}$ へと一段階丸め込まれます。
+* **Algebraic Mechanism:** The open deuteron state immediately captures an adjacent proton within minimal $C_n$ ticks. Projecting onto the complex phase circle $S^1$ ( $G_2 \to U(1)$ ), excess energy is radiated as a gamma-ray photon ($\gamma$) into the $K < 0$ diffusive regime, rounding the nucleus into a three-body $^3\text{He}$ configuration.
+* **離散的意味:** 開いた状態の重陽子が最短フレーム更新で陽子を捕獲し、複素位相  $S^1$  への射影によって余剰エネルギーをガンマ線光子（ $K < 0$ 拡散）として切り離し、3核子対称の $^3\text{He}$ へと一段階丸め込まれます。
 
 ### Step 3: Principal-Ideal Condensation & Feedback ($^3\text{He} + {}^3\text{He} \to {}^4\text{He} + 2p$)
 * **Algebraic Mechanism:** Two $^3\text{He}$ clusters (6 nucleons) collide and undergo strict orthogonal splitting ($P_1 P_2 = 0$). Four nucleons ($2p + 2n$) lock into a closed, spin-0 **principal ideal ($^4\text{He}$)** in the $K > 0$ spherical regime, while the two excess protons ($2p$) are orthogonally ejected back to Step 1 as fresh input frames.
-* **離散的意味:** 2つの $^3\text{He}$ （計6核子）が直交射影によって排他的に分割され、4核子が $K > 0$ の閉じた**単項イデアル（ $^4\text{He}$ ）**として完全に回収される一方、余剰の2陽子（ $2p$ ）が弾き出されて再び Step 1 の入力へと還流します。
+* **離散的意味:** 2つの $^3\text{He}$ （計6核子）が直交射影によって排他的に分割され、4核子が $K > 0$ の閉じた **単項イデアル（ $^4\text{He}$ ）** として完全に回収される一方、余剰の2陽子（ $2p$ ）が弾き出されて再び Step 1 の入力へと還流します。
 
 ---
 
